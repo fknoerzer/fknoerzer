@@ -10,7 +10,7 @@ Beantwortet Fragen zu sechs Herstellerhandbüchern, rund 1.300 indizierte Seiten
 
 Ohne RAG-Framework gebaut, damit jeder Schritt einzeln messbar bleibt. 17 ADRs, 190 Tests, CI mit Datenbank-Container, mypy strict, Ruff, Abhängigkeitsprüfung bei jedem Push.
 
-`Python` · `PostgreSQL/pgvector` · `OpenAI Embeddings` · `Claude`
+`Python` · `PostgreSQL/pgvector` · `OpenAI Embeddings`
 
 **[reverse-prompt-game](https://github.com/fknoerzer/reverse-prompt-game)** · Ein Spiel über LLM-Sicherheit
 
