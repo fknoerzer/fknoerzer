@@ -1,6 +1,6 @@
 ## Florian Knörzer
 
-Lead Software Engineer, vier Jahre Java und Spring im öffentlichen Sektor, dazu Kafka, PostgreSQL, Azure, Terraform und Docker. Aktuell erweitere ich mein Profil um KI-Anwendungsentwicklung.
+Software Engineer, vier Jahre Java und Spring im öffentlichen Sektor, dazu Kafka, PostgreSQL, Azure, Terraform und Docker. Aktuell erweitere ich mein Profil um KI-Anwendungsentwicklung.
 
 ### Eigene Projekte
 
