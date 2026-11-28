@@ -8,7 +8,7 @@ Lead Software Engineer, vier Jahre Java und Spring im öffentlichen Sektor, dazu
 
 Beantwortet Fragen zu sechs Herstellerhandbüchern, rund 1.300 indizierte Seiten, mit Quellenangabe bis auf die Seite. Evaluiert gegen 36 manuell verifizierte Fragen.
 
-`Python` · `PostgreSQL/pgvector` · `OpenAI Embeddings`
+`Python` · `PostgreSQL/pgvector` · `OpenAI Embeddings` · `Claude`
 
 **[reverse-prompt-game](https://github.com/fknoerzer/reverse-prompt-game)** · Ein Spiel über LLM-Sicherheit
 
