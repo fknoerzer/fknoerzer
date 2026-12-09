@@ -1,6 +1,6 @@
 ## Florian Knörzer
 
-Software Engineer mit rund vier Jahren Erfahrung in der Fullstack-Entwicklung mit Schwerpunkt auf Java und Spring, in regulierten Umgebungen des öffentlichen Sektors. Aktuell erweitere ich mein Profil um KI-Anwendungsentwicklung.
+Software Engineer mit rund vier Jahren Erfahrung in der Fullstack-Entwicklung. Schwerpunkt auf Java und Spring in regulierten Umgebungen des öffentlichen Sektors. Aktuell erweitere ich mein Profil um KI-Anwendungsentwicklung.
 
 ### Eigene Projekte
 
